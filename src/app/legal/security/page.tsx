@@ -27,7 +27,7 @@ const securityMeasures = [
 
 export default function DataSecurityPage() {
   return (
-    <div className="dark bg-background text-foreground">
+    <div className="bg-background text-foreground">
       <Navbar />
       <main className="container mx-auto px-4 py-24 sm:py-32">
         <div className="mx-auto max-w-2xl text-center">
@@ -35,10 +35,10 @@ export default function DataSecurityPage() {
             Data Security
           </p>
           <h1 className="mt-2 font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Enterprise-Grade Security for Your Peace of Mind
+            Data Security and Privacy
           </h1>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            At FastFind360, we understand that data security is paramount. We have built our infrastructure from the ground up with security as a core principle to protect your data and our systems.
+            GombePlannerAssist is a research project that processes publicly available building footprint data. We are committed to maintaining appropriate security measures for this research application.
           </p>
         </div>
         <div className="mx-auto mt-16 grid max-w-none grid-cols-1 gap-8 sm:mt-20 lg:grid-cols-2 lg:mt-24">
@@ -66,7 +66,7 @@ export default function DataSecurityPage() {
             <p className="mt-4 text-lg leading-8 text-muted-foreground">
               If you believe you have found a security vulnerability in our service, please let us know. We take all reports seriously and will investigate them promptly.
             </p>
-            <p className="mt-4 text-lg text-muted-foreground">Please email <a href="mailto:security@fastfind360.com" className="text-primary hover:underline">security@fastfind360.com</a> with the details.</p>
+            <p className="mt-4 text-lg text-muted-foreground">Please contact the Department of Computer Science, Gombe State University, or GOSUPDA with any security concerns.</p>
         </div>
       </main>
       <Footer />

@@ -5,6 +5,8 @@ interface BuildingState {
   // Global App State
   isAdminView: boolean;
   toggleAdminView: () => void;
+  viewMode: 'map' | 'list';
+  setViewMode: (mode: 'map' | 'list') => void;
   
   // Raw and Processed Data
   buildings: Building[];
@@ -44,6 +46,8 @@ export const useStore = create<BuildingState>((set, get) => ({
   // App state
   isAdminView: false,
   toggleAdminView: () => set((state) => ({ isAdminView: !state.isAdminView })),
+  viewMode: 'map' as 'map' | 'list',
+  setViewMode: (mode) => set({ viewMode: mode }),
 
   // Data state
   buildings: [],

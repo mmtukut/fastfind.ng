@@ -3,14 +3,14 @@ import { Footer } from '@/components/landing/Footer';
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="dark bg-background text-foreground">
+    <div className="bg-background text-foreground">
       <Navbar />
       <main className="container mx-auto px-4 py-24 sm:py-32">
         <article className="prose prose-invert lg:prose-xl mx-auto">
           <h1>Privacy Policy</h1>
           <p className="lead">Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
           
-          <p>FastFind360 ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our services.</p>
+          <p>GombePlannerAssist is a research project developed at Gombe State University. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use this research application.</p>
 
           <h2>1. Information We Collect</h2>
           <p>We may collect information about you in a variety of ways. The information we may collect includes:</p>
@@ -43,10 +43,11 @@ export default function PrivacyPolicyPage() {
           <p>We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable, and no method of data transmission can be guaranteed against any interception or other type of misuse.</p>
 
           <h2>5. Contact Us</h2>
-          <p>If you have questions or comments about this Privacy Policy, please contact us at:</p>
+          <p>If you have questions or comments about this Privacy Policy, please contact:</p>
           <p>
-            FastFind360 Legal Department<br/>
-            legal@fastfind360.com
+            Department of Computer Science<br/>
+            Gombe State University<br/>
+            Gombe, Nigeria
           </p>
         </article>
       </main>

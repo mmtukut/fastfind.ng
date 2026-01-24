@@ -1,4 +1,4 @@
-export type BuildingClassification = 'residential' | 'commercial' | 'industrial' | 'institutional' | 'mixed' | 'unknown';
+export type BuildingClassification = 'residential' | 'commercial' | 'industrial';
 
 export interface BuildingProperties {
   // From CSV

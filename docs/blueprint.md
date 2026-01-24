@@ -1,13 +1,18 @@
-# **App Name**: FastFind360
+# **App Name**: GombePlannerAssist
+
+## Project Overview:
+
+Satellite-Based Automated Building Detection and Classification System for Urban Planning in Gombe State Using Machine Learning. A research project developed at Gombe State University in collaboration with GOSUPDA.
 
 ## Core Features:
 
-- Property Mapping: Display buildings on a map using Mapbox GL JS with custom styling and layers to differentiate building types.
-- Data Filtering: Filter buildings based on type (residential, commercial, industrial, institutional), size range, and detection confidence to refine the displayed data.
-- Executive Dashboard: Provide a dashboard with key metrics such as total buildings, total area, revenue potential, and building classifications with visual charts.
-- Government Admin Dashboard: Enable a toggleable admin view for managing flagged properties, enforcement queue, and revenue metrics.
-- Data Export: Allow exporting filtered or full building data as a CSV file for further analysis.
-- AI-Powered Building Classification: The platform's AI-engine examines satellite imagery to classify new buildings. It has access to historical and current building registries tool, and if it is unsure about whether a building appears on that list, the engine can attempt to retrieve building records using geolocation to assist in identifying potentially unregistered properties for review.
+- Building Mapping: Display 245,254 building footprints on a map using Mapbox GL JS with custom styling and layers to differentiate building types (Residential, Commercial, Industrial).
+- Machine Learning Classification: Random Forest classifier trained on geometric features (area, perimeter, compactness) achieving 99.998% accuracy.
+- Data Filtering: Filter buildings based on type (residential, commercial, industrial), size range, and detection confidence to refine the displayed data.
+- Statistics Dashboard: Provide a dashboard with key metrics such as total buildings, total area, building classifications, and distribution by type with visual charts.
+- Interactive Spatial Analysis: Real-time filtering and visualization of classified building data to support infrastructure planning and development control.
+- Data Export: Allow exporting filtered or full building data as a CSV file for use in external GIS software and spreadsheet analysis.
+- Property Detail View: Click individual buildings to view detailed information including classification, area, perimeter, compactness, and coordinates.
 
 ## Style Guidelines:
 

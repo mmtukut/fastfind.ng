@@ -11,25 +11,25 @@ import {
 
 const features = [
   {
-    name: 'AI-Powered Classification',
+    name: 'Machine Learning Classification',
     description:
-      'Leverages satellite imagery and proprietary AI models to classify buildings with 99.8% accuracy, identifying unregistered and non-compliant properties at scale.',
+      'Random Forest classifier trained on geometric features achieves 99.998% accuracy in categorizing buildings into Residential, Commercial, and Industrial types using satellite-derived building footprints.',
     icon: Target,
     bgColor: 'bg-primary/10',
     iconColor: 'text-primary',
   },
   {
-    name: 'Enterprise-Grade Verification',
+    name: 'Comprehensive Building Inventory',
     description:
-      'Provides a verifiable, tamper-proof digital record for every property, integrating seamlessly with government databases and financial systems to eliminate fraud.',
-    icon: ShieldCheck,
+      'Complete database of 245,254 building footprints across Gombe State, extracted from Google Open Buildings dataset, providing planners with up-to-date geospatial information for evidence-based decision making.',
+    icon: Database,
     bgColor: 'bg-sky-500/10',
     iconColor: 'text-sky-400',
   },
   {
-    name: 'Revenue Intelligence API',
+    name: 'Interactive Spatial Analysis',
     description:
-      'Unlocks unprecedented revenue insights for governments and financial institutions with real-time data on property development, value, and compliance status.',
+      'Web-based mapping platform enables real-time filtering, visualization, and analysis of classified building data, supporting infrastructure planning, service delivery, and development control.',
     icon: BarChart,
     bgColor: 'bg-amber-500/10',
     iconColor: 'text-amber-400',
@@ -42,15 +42,15 @@ export function Features() {
       <div className="container">
         <div className="mx-auto max-w-2xl text-center">
           <p className="font-headline text-lg font-semibold leading-8 tracking-tight text-primary">
-            The Foundational Layer
+            Research Project
           </p>
           <h2 className="mt-2 font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Technology for a Transparent Market
+            Supporting Urban Planning in Gombe State
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            We are not an app; we are the core infrastructure. Our deep-tech
-            stack is purpose-built to solve systemic trust issues in Africa's
-            property markets, starting with Nigeria.
+            GombePlannerAssist is a research project developed to address the critical data gap in urban planning. 
+            By leveraging machine learning and freely available satellite data, we provide GOSUPDA with a 
+            scalable, cost-effective solution for building inventory management and evidence-based planning.
           </p>
         </div>
         <div className="mx-auto mt-16 max-w-none sm:mt-20 lg:mt-24">

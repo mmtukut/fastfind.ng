@@ -17,8 +17,8 @@ const spaceGrotesk = Space_Grotesk({
 
 
 export const metadata: Metadata = {
-  title: 'FastFind360 - Property Intelligence Platform',
-  description: 'Africa\'s first satellite-powered property intelligence system for government revenue intelligence.',
+  title: 'GombePlannerAssist - Building Detection & Classification for Urban Planning',
+  description: 'Satellite-based automated building detection and classification system for urban planning in Gombe State using machine learning.',
 };
 
 export default function RootLayout({
@@ -27,13 +27,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning className="light">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
-      {/* The default theme is dark, but pages can override it by adding 'light' to the html tag */}
-      <body className={cn(inter.variable, spaceGrotesk.variable)}>
+      {/* Light theme by default */}
+      <body className={cn(inter.variable, spaceGrotesk.variable, 'bg-background text-foreground')}>
         {children}
         <Toaster />
       </body>

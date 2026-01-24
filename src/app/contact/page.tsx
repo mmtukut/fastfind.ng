@@ -7,7 +7,7 @@ import { Textarea } from '@/components/ui/textarea';
 
 export default function ContactPage() {
   return (
-    <div className="dark bg-background text-foreground">
+    <div className="bg-background text-foreground">
       <Navbar />
       <main className="container mx-auto px-4 py-24 sm:py-32">
         <div className="mx-auto max-w-2xl text-center">
@@ -15,10 +15,10 @@ export default function ContactPage() {
             Contact Us
           </p>
           <h1 className="mt-2 font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Let's Build Together
+            Contact GOSUPDA
           </h1>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            Whether you're a government entity, a financial institution, or a developer, we're ready to discuss how our infrastructure can power your success.
+            For inquiries about GombePlannerAssist or to provide feedback on the system, please contact the Gombe State Urban Planning and Development Authority (GOSUPDA) or the Department of Computer Science at Gombe State University.
           </p>
         </div>
         <div className="mx-auto mt-16 max-w-xl sm:mt-20">

@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 export default function CompanyPage() {
   return (
-    <div className="dark bg-background text-foreground">
+    <div className="bg-background text-foreground">
       <Navbar />
       <main className="container mx-auto px-4 py-24 sm:py-32">
         <div className="mx-auto max-w-3xl text-center">
@@ -13,10 +13,10 @@ export default function CompanyPage() {
             Our Company
           </p>
           <h1 className="mt-2 font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Building the Future of African Real Estate
+            Satellite-Based Building Detection for Urban Planning
           </h1>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            FastFind360 was founded on a simple but powerful premise: that trust and transparency are the bedrock of a thriving property market. We are a team of engineers, data scientists, and policy experts dedicated to building the deep-tech infrastructure required to unlock Africa's full real estate potential.
+            GombePlannerAssist is a research project developed as part of a B.Sc. Computer Science degree at Gombe State University. This system addresses the critical data gap in urban planning by providing automated building detection and classification using machine learning and freely available satellite data.
           </p>
         </div>
         <div className="mt-16 sm:mt-24">
@@ -32,26 +32,22 @@ export default function CompanyPage() {
         <div className="mx-auto mt-16 grid max-w-3xl gap-y-12 text-center sm:mt-24 lg:max-w-none lg:grid-cols-2 lg:gap-x-16">
             <div className="lg:text-left">
               <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Our Mission
+                Project Objectives
               </h2>
               <p className="mt-6 text-lg leading-8 text-muted-foreground">
-                Our mission is to create a single source of truth for property data across Africa. By harnessing satellite technology, AI, and enterprise-grade verification, we are eliminating the systemic inefficiencies and fraud that have held back development. We empower governments to maximize revenue, help financial institutions to minimize risk, and enable developers and individuals to transact with confidence.
+                This research project aims to develop a machine learning-based system for automated building detection and classification to support urban planning in Gombe State. By leveraging the Google Open Buildings dataset and Random Forest classification, we provide GOSUPDA with a scalable, cost-effective solution for maintaining accurate building inventories and supporting evidence-based planning decisions.
               </p>
             </div>
             <div className="rounded-2xl border border-border/50 bg-secondary/50 p-8 text-center flex flex-col items-center justify-center">
-                <h3 className="font-headline text-2xl font-bold tracking-tight text-foreground">Our Journey</h3>
+                <h3 className="font-headline text-2xl font-bold tracking-tight text-foreground">Research Context</h3>
                 <p className="mt-4 text-muted-foreground">
-                    FastFind360 is a proud graduate of the NIGCOMSAT Accelerator Program. This partnership has been instrumental in our mission to leverage cutting-edge satellite technology for national development.
+                    This project was developed under the supervision of Mr. Abdulkadir Abubakar Lamido at Gombe State University, in collaboration with the Gombe State Urban Planning and Development Authority (GOSUPDA). The system addresses the urgent need for accurate, up-to-date geospatial information on building stock to support effective urban management.
                 </p>
-                 <a href="https://nigcomsat.gov.ng/" target="_blank" rel="noopener noreferrer" className="mt-6">
-                    <Image 
-                        src="https://firebasestorage.googleapis.com/v0/b/studio-8745024075-1f679.firebasestorage.app/o/nigcomsat.jpeg?alt=media&token=82b9081c-455f-412c-903f-fc53b13fb4bd"
-                        alt="NIGCOMSAT Logo"
-                        width={200}
-                        height={48}
-                        className="object-contain"
-                    />
-                </a>
+                <p className="mt-4 text-sm text-muted-foreground">
+                    B.Sc. Computer Science Research Project<br />
+                    Gombe State University<br />
+                    January 2026
+                </p>
             </div>
         </div>
       </main>

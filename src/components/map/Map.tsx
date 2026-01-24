@@ -18,8 +18,6 @@ export const classificationColors: Record<string, string> = {
   residential: '#3B82F6', // Blue
   commercial: '#F59E0B', // Amber
   industrial: '#8B5CF6', // Purple
-  institutional: '#10B981', // Emerald
-  mixed: '#6B7280', // Gray
   default: '#9CA3AF',
 };
 
@@ -41,24 +39,15 @@ export default function Map({ buildings, onBuildingClick, selectedBuildingId }: 
     if (mapContainer.current) {
       map.current = new mapboxgl.Map({
         container: mapContainer.current,
-        style: 'mapbox://styles/mapbox/satellite-streets-v12',
+        style: 'mapbox://styles/mapbox/light-v11',
         center: [11.1672, 10.2897],
         zoom: 12,
-        pitch: 45,
+        pitch: 0,
         antialias: true,
       });
 
       map.current.on('load', () => {
         setIsMapLoaded(true);
-
-        // Add 3D terrain
-        map.current?.addSource('mapbox-dem', {
-          'type': 'raster-dem',
-          'url': 'mapbox://mapbox.mapbox-terrain-dem-v1',
-          'tileSize': 512,
-          'maxzoom': 14
-        });
-        map.current?.setTerrain({ 'source': 'mapbox-dem', 'exaggeration': 1.5 });
       });
       
       map.current.on('click', 'buildings-fill', (e) => {
@@ -117,8 +106,6 @@ export default function Map({ buildings, onBuildingClick, selectedBuildingId }: 
             'residential', classificationColors.residential,
             'commercial', classificationColors.commercial,
             'industrial', classificationColors.industrial,
-            'institutional', classificationColors.institutional,
-            'mixed', classificationColors.mixed,
             classificationColors.default,
           ],
           'fill-opacity': 0.7,
@@ -170,7 +157,7 @@ export default function Map({ buildings, onBuildingClick, selectedBuildingId }: 
         mapInstance.flyTo({
             center: center as LngLatLike,
             zoom: 18,
-            pitch: 60,
+            pitch: 0,
         });
       }
 

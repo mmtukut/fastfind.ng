@@ -16,8 +16,6 @@ const buildingTypes: { id: BuildingClassification, icon: React.ElementType, labe
   { id: 'residential', icon: Home, label: 'Residential', color: 'blue' },
   { id: 'commercial', icon: Store, label: 'Commercial', color: 'amber' },
   { id: 'industrial', icon: Factory, label: 'Industrial', color: 'purple' },
-  { id: 'institutional', icon: School, label: 'Institutional', color: 'sky' },
-  { id: 'mixed', icon: Building, label: 'Mixed-Use', color: 'gray' },
 ];
 
 const typeStyles: { [key: string]: { border: string; bg: string; iconContainer: string; icon: string; text: string; } } = {
@@ -46,6 +44,8 @@ export function FilterPanel({ buildings }: { buildings: BuildingType[] }) {
       ? filters.selectedTypes.filter(t => t !== id) 
       : [...filters.selectedTypes, id];
     setSelectedTypes(newTypes as BuildingClassification[]);
+    // Auto-apply filters when toggling types
+    setTimeout(() => applyFilters(), 0);
   };
 
   const buildingCounts = useMemo(() => {
@@ -143,7 +143,11 @@ export function FilterPanel({ buildings }: { buildings: BuildingType[] }) {
               <Slider 
                 min={0} max={5000} step={10} 
                 value={filters.sizeRange} 
-                onValueChange={(value) => setSizeRange(value as [number, number])}
+                onValueChange={(value) => {
+                  setSizeRange(value as [number, number]);
+                  // Auto-apply filters when changing size
+                  setTimeout(() => applyFilters(), 0);
+                }}
               />
             </div>
           </div>
@@ -166,7 +170,11 @@ export function FilterPanel({ buildings }: { buildings: BuildingType[] }) {
               <Slider 
                 min={0} max={100} step={1} 
                 value={[filters.confidence]} 
-                onValueChange={(value) => setConfidence(value[0])}
+                onValueChange={(value) => {
+                  setConfidence(value[0]);
+                  // Auto-apply filters when changing confidence
+                  setTimeout(() => applyFilters(), 0);
+                }}
               />
             </div>
           </div>

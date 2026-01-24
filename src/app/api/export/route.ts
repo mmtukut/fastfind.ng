@@ -75,7 +75,7 @@ export async function GET(req: NextRequest) {
       status: 200,
       headers: {
         'Content-Type': 'text/csv',
-        'Content-Disposition': 'attachment; filename="fastfind360_export.csv"',
+        'Content-Disposition': 'attachment; filename="gombeplannerassist_export.csv"',
       },
     });
   } catch (error) {

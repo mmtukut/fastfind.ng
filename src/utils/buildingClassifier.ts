@@ -6,8 +6,6 @@ export function estimateValue(classification: BuildingClassification, area: numb
         case 'residential': return area * 500;
         case 'commercial': return area * 1200;
         case 'industrial': return area * 600;
-        case 'institutional': return area * 800;
-        case 'mixed': return area * 700;
         default: return area * 400;
     }
 }

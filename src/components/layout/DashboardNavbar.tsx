@@ -12,7 +12,7 @@ import { Logo } from './Logo';
 import { useFilters } from '@/hooks/useFilters';
 
 export function DashboardNavbar() {
-  const { isAdminView, toggleAdminView, activeFilters, buildings } = useStore();
+  const { isAdminView, toggleAdminView, activeFilters, buildings, viewMode, setViewMode } = useStore();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { filteredBuildings } = useFilters(buildings);
 
@@ -42,11 +42,20 @@ export function DashboardNavbar() {
             </Link>
             
             <div className="hidden md:flex items-center bg-gray-100 rounded-lg p-1">
-              <Button size="sm" className="bg-white shadow rounded-md text-primary">
+              <Button 
+                size="sm" 
+                onClick={() => setViewMode('map')}
+                className={viewMode === 'map' ? 'bg-white shadow rounded-md text-primary' : 'bg-transparent text-gray-600 hover:text-gray-900'}
+              >
                 <Map className="w-4 h-4 mr-2" />
                 Map View
               </Button>
-              <Button size="sm" variant="ghost" className="text-gray-600">
+              <Button 
+                size="sm" 
+                onClick={() => setViewMode('list')}
+                variant="ghost" 
+                className={viewMode === 'list' ? 'bg-white shadow rounded-md text-primary' : 'text-gray-600 hover:text-gray-900'}
+              >
                 <List className="w-4 h-4 mr-2" />
                 List View
               </Button>
@@ -72,8 +81,13 @@ export function DashboardNavbar() {
               </div>
               <Separator orientation="vertical" className="h-8" />
               <div>
-                <p className="text-xs text-gray-500">Revenue Potential</p>
-                <p className="font-bold text-gray-800">₦{(revenuePotential / 1e9).toFixed(2)}B</p>
+                <p className="text-xs text-gray-500">Coverage Area</p>
+                <p className="font-bold text-gray-800">
+                  {filteredBuildings.length > 0 
+                    ? `${(filteredBuildings.reduce((sum, b) => sum + (b.properties.area_in_meters || 0), 0) / 1e6).toFixed(2)} km²`
+                    : '0.00 km²'
+                  }
+                </p>
               </div>
             </div>
             

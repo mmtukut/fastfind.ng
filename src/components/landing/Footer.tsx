@@ -35,7 +35,7 @@ export function Footer() {
                 <Logo className="h-10 w-auto" />
             </Link>
             <p className="text-sm leading-6 text-muted-foreground">
-              Building the foundational infrastructure for property intelligence in Africa.
+              Satellite-based automated building detection and classification system for urban planning in Gombe State using machine learning.
             </p>
           </div>
           <div className="mt-16 grid grid-cols-2 gap-8 xl:col-span-2 xl:mt-0">
@@ -81,19 +81,11 @@ export function Footer() {
         </div>
 
         <div className="mt-16 border-t border-border/50 pt-8 flex flex-col sm:flex-row justify-between items-center gap-6">
-            <p className="text-xs leading-5 text-muted-foreground">&copy; {new Date().getFullYear()} FastFind360. All rights reserved.</p>
+            <p className="text-xs leading-5 text-muted-foreground">&copy; {new Date().getFullYear()} GombePlannerAssist. Research Project - Gombe State University.</p>
 
             <div className="flex items-center gap-3">
-                <p className="text-xs text-muted-foreground">Proudly accelerated by</p>
-                <a href="https://nigcomsat.gov.ng/" target="_blank" rel="noopener noreferrer">
-                    <Image 
-                        src="https://firebasestorage.googleapis.com/v0/b/studio-8745024075-1f679.firebasestorage.app/o/nigcomsat.jpeg?alt=media&token=82b9081c-455f-412c-903f-fc53b13fb4bd"
-                        alt="NIGCOMSAT Logo"
-                        width={32}
-                        height={32}
-                        className="object-contain rounded-full"
-                    />
-                </a>
+                <p className="text-xs text-muted-foreground">Developed for</p>
+                <p className="text-xs font-semibold text-foreground">GOSUPDA</p>
             </div>
         </div>
 

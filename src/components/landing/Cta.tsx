@@ -14,20 +14,20 @@ export function Cta() {
       <div className="container relative">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Unlock Africa's Property Market
+            Empowering Evidence-Based Urban Planning
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            FastFind360 is building the foundational infrastructure for a transparent and efficient real estate ecosystem. Join us in transforming the landscape.
+            GombePlannerAssist provides urban planners with comprehensive building data and automated classification to support infrastructure planning, service delivery, and development control in Gombe State.
           </p>
           <div className="mt-10 flex items-center justify-center gap-x-6">
             <Button asChild size="lg" className="shadow-lg shadow-primary/20">
               <Link href="/dashboard">
-                Launch App <ArrowRight className="ml-2 h-5 w-5" />
+                Launch Dashboard <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href="mailto:contact@fastfind360.com">
-                Contact Sales <Mail className="ml-2 h-5 w-5" />
+              <Link href="/contact">
+                Contact GOSUPDA <Mail className="ml-2 h-5 w-5" />
               </Link>
             </Button>
           </div>

@@ -3,7 +3,7 @@ import Papa from 'papaparse';
 
 const API_URL = process.env.NODE_ENV === 'development'
   ? 'http://localhost:9002/api/buildings'
-  : 'https://fastfind360.vercel.app/api/buildings';
+  : process.env.NEXT_PUBLIC_APP_URL ? `${process.env.NEXT_PUBLIC_APP_URL}/api/buildings` : '/api/buildings';
 
 
 async function getBuildingData(filters: any) {
@@ -81,7 +81,7 @@ export async function GET(req: NextRequest) {
       status: 200,
       headers: {
         'Content-Type': 'text/csv',
-        'Content-Disposition': 'attachment; filename="fastfind360_export.csv"',
+        'Content-Disposition': 'attachment; filename="gombeplannerassist_export.csv"',
       },
     });
   } catch (error) {
